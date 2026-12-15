@@ -30,7 +30,7 @@ python tools/reproduce_metrics.py --output runs/recomputed_metrics.json
 ```
 
 Installation may require internet access to obtain third-party dependencies. After installation, all commands above work offline.
-`requirements-tested.txt` records the directly used dependency versions in the validation environment; it is not a cross-platform lockfile.
+`requirements-tested.txt` keeps the original numerical dependencies and selects setuptools 84.2.1 for new builds. The historical validation used setuptools 81.0.0.
 
 ## Contents
 

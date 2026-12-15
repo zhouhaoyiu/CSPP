@@ -6,4 +6,5 @@ h5py==3.16.0
 scipy==1.18.1
 obspy==1.5.0
 seisbench==0.12.5
-setuptools==81.0.0
+# Original validation used setuptools 81.0.0. Use the patched build tool for new installations.
+setuptools==84.2.1
