@@ -12,8 +12,7 @@ python -m pytest -q tests
 
 The package requires Python >=3.10, NumPy and PyTorch. Local validation uses Python
 3.12 on macOS ARM64; the included Linux CI configuration is not a report of a
-completed GitHub run. `requirements-tested.txt` records the historical validation
-versions, not a portable lockfile. The current validation environment is recorded
+completed GitHub run. `requirements-tested.txt` lists the validation versions with one build-tool update. The original environment used setuptools 81.0.0. New builds require setuptools 84.1.0 or later and the constraints file selects 84.2.1. The current validation environment is recorded
 in `provenance/repository_validation.json` after validation.
 
 Optional dependencies:
